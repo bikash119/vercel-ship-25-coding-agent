@@ -34,6 +34,56 @@ To create a GitHub Personal Access Token (PAT):
 7. Copy the token immediately (you won't be able to see it again)
 8. Add it to your `.env.local` file as `GITHUB_TOKEN`
 
+## Contributing
+
+We welcome contributions to this project! Here's how you can help:
+
+### Getting Started
+
+1. Fork the repository
+2. Clone your fork locally
+3. Create a new branch for your feature or bug fix
+4. Make your changes
+5. Test your changes
+6. Commit your changes with a descriptive commit message
+7. Push to your fork
+8. Open a pull request
+
+### Development Setup
+
+1. Follow the setup instructions in the main README
+2. Make sure all environment variables are properly configured
+3. Run `pnpm install` to install dependencies
+4. Start the development server with `vercel dev`
+
+### Code Guidelines
+
+- Follow existing code style and conventions
+- Write clear, descriptive commit messages
+- Add comments for complex logic
+- Ensure your code works with the existing API structure
+
+### Running Tests
+
+```bash
+pnpm test
+```
+
+### Reporting Issues
+
+If you find a bug or have a suggestion, please open an issue on GitHub with:
+- A clear description of the problem
+- Steps to reproduce (for bugs)
+- Expected vs actual behavior
+- Your environment details
+
+### Pull Request Process
+
+1. Ensure your code follows the project's coding standards
+2. Update documentation if needed
+3. Make sure all tests pass
+4. Provide a clear description of your changes in the PR
+
 ## Usage
 
 ```bash
